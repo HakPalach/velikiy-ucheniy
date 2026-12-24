@@ -1,0 +1,14 @@
+{
+  "criteria": {
+    "photographed": {
+      "trigger": "exposure:frame_exposed",
+      "conditions": {
+        "exposure": {
+          "entity_in_frame": {
+            "type": "arachnid:wolf_spider"
+          }
+        }
+      }
+    }
+  }
+}
