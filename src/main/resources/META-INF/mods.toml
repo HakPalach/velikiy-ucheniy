@@ -1,0 +1,37 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="velikiyucheniy"
+version="1.0.0"
+displayName="Великий исследователь"
+description='''Панель квестов и система исследовательских достижений.'''
+
+[[dependencies.velikiyucheniy]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.velikiyucheniy]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.velikiyucheniy]]
+modId="exposure"
+mandatory=false
+versionRange="[1.0,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.velikiyucheniy]]
+modId="arachnid"
+mandatory=false
+versionRange="[1.0,)"
+ordering="AFTER"
+side="BOTH"
