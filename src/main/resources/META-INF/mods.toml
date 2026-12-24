@@ -6,7 +6,7 @@ license="All Rights Reserved"
 modId="velikiyucheniy"
 version="1.0.0"
 displayName="Великий исследователь"
-description='''Панель квестов и система исследовательских достижений.'''
+description='''Квестовая панель для исследователей мира Minecraft.'''
 
 [[dependencies.velikiyucheniy]]
 modId="forge"
